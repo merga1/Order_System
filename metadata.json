@@ -1,0 +1,8 @@
+{
+  "name": "Hotel Ordering & Management",
+  "description": "A comprehensive hotel ordering and administration panel for managing menus, orders, tables, and customers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
